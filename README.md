@@ -1,6 +1,6 @@
 # kimi-cli-worker — Скилл подключения Kimi Code CLI к Antigravity
 
-**`kimi-cli-worker`** — универсальный модульный скилл-аддон для Antigravity, который позволяет использовать **Kimi Code CLI** (`kimi`) как вспомогательного исполнителя для изолированных задач — как в паре с оркестратором **[ProjectOrk](https://github.com/MaximilianDeLesion/ProjectOrk)**, так и самостоятельно.
+**`kimi-cli-worker`** — универсальный модульный скилл-аддон для Antigravity, который позволяет использовать **Kimi Code CLI** (`kimi`) как вспомогательного исполнителя для изолированных задач — как в паре с оркестратором **[Project-Ork](https://github.com/MaximilianDeLesion/Project-Ork)**, так и самостоятельно.
 
 ---
 
@@ -38,7 +38,7 @@ git clone https://github.com/MaximilianDeLesion/kimi-cli-worker.git ~/.gemini/co
 
 1. **Контроль квоты (≤ 15–20%):** скилл предписывает не тратить на один крупный проект более 15–20% месячного лимита Kimi Plus и не использовать Kimi для тяжёлой архитектуры с нуля.
 2. **Правило 2 попыток:** если Kimi не смог закрыть задачу за 2 итерации, оркестратор прекращает гонять его по кругу и эскалирует задачу себе или более сильной модели.
-3. **Изоляция в `git worktree`:** при совместной работе с `ProjectOrk` Kimi запускается строго в отдельной рабочей папке (`..\<repo>-wt\task-<id>`) с явным запретом на `git push`, `git merge`, `git reset --hard`, `git checkout main` и `git switch main`.
+3. **Изоляция в `git worktree`:** при совместной работе с `Project-Ork` Kimi запускается строго в отдельной рабочей папке (`..\<repo>-wt\task-<id>`) с явным запретом на `git push`, `git merge`, `git reset --hard`, `git checkout main` и `git switch main`.
 4. **Проверка результата Оркестратором:** после завершения Kimi-воркера основной агент сам проверяет `git diff` и прогоняет тесты перед слиянием ветки.
 
 ---
