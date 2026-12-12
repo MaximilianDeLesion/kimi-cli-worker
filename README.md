@@ -22,6 +22,13 @@
 
 ## Установка в Antigravity
 
+**Через [skills.sh](https://skills.sh) (рекомендуется, работает для Antigravity, Claude Code, Cursor, Codex и др.):**
+```bash
+npx skills add MaximilianDeLesion/kimi-cli-worker
+```
+
+Или вручную:
+
 **Windows (PowerShell):**
 ```powershell
 git clone https://github.com/MaximilianDeLesion/kimi-cli-worker.git "$env:USERPROFILE\.gemini\config\skills\kimi-cli-worker"
